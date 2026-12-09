@@ -1,0 +1,13 @@
+.adopt-page__form-area {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 60rem) {
+  .adopt-page__form-area {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}

@@ -1,0 +1,64 @@
+.cat-dialog {
+  width: calc(100% - 2rem);
+  max-width: 50rem;
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: none;
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: 0 1rem 3rem rgb(0 0 0 / 0.3);
+}
+
+.cat-dialog::backdrop {
+  background-color: rgb(42 31 26 / 0.65);
+}
+
+.cat-dialog__content {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.cat-dialog__image {
+  display: block;
+  width: 100%;
+}
+
+.cat-dialog__text {
+  padding: 1.5rem;
+}
+
+.cat-dialog__facts {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  border-collapse: collapse;
+}
+
+.cat-dialog__facts th,
+.cat-dialog__facts td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+/* Alternating rows without numbered class names */
+.cat-dialog__facts tr:nth-child(odd) {
+  background-color: var(--color-tint);
+}
+
+.cat-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+@media (min-width: 44rem) {
+  .cat-dialog__content {
+    grid-template-columns: 2fr 3fr;
+  }
+
+  .cat-dialog__image {
+    height: 100%;
+    object-fit: cover;
+  }
+}

@@ -1,0 +1,36 @@
+.cats-page__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.cats-page__results-heading {
+  margin-bottom: 0.25rem;
+}
+
+.cats-page__count {
+  color: var(--color-muted);
+}
+
+.cats-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cats-page__empty {
+  padding: 1.5rem;
+  background-color: var(--color-tint);
+  border-radius: 0.75rem;
+}
+
+/* Filters sit in a sidebar on wide screens */
+@media (min-width: 56rem) {
+  .cats-page__layout {
+    grid-template-columns: 16rem 1fr;
+    align-items: start;
+  }
+}

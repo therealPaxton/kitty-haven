@@ -1,0 +1,24 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem 0;
+}
+
+.main:focus {
+  outline: none;
+}
+
+.page__intro {
+  max-width: 45rem;
+  margin-bottom: 2rem;
+  color: var(--color-muted);
+  font-size: 1.125rem;
+}

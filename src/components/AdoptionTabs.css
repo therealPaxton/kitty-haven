@@ -1,0 +1,75 @@
+.adoption-tabs__tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  border-bottom: 0.125rem solid var(--color-primary-dark);
+}
+
+.adoption-tabs__tab {
+  padding: 0.6rem 1.1rem;
+  border: 0.125rem solid var(--color-border);
+  border-bottom: none;
+  border-radius: 0.5rem 0.5rem 0 0;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adoption-tabs__tab:hover {
+  background-color: var(--color-tint);
+}
+
+.adoption-tabs__tab[aria-selected='true'] {
+  border-color: var(--color-primary-dark);
+  background-color: var(--color-primary-dark);
+  color: #ffffff;
+}
+
+.adoption-tabs__panel {
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border: 0.0625rem solid var(--color-border);
+  border-top: none;
+  border-radius: 0 0 0.75rem 0.75rem;
+}
+
+.adoption-tabs__steps,
+.adoption-tabs__list {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.adoption-tabs__steps li,
+.adoption-tabs__list li {
+  margin-bottom: 0.5rem;
+}
+
+.adoption-tabs__table {
+  width: 100%;
+  max-width: 32rem;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+}
+
+.adoption-tabs__table caption {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.adoption-tabs__table th,
+.adoption-tabs__table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.adoption-tabs__table thead tr {
+  border-bottom: 0.125rem solid var(--color-ink);
+}
+
+/* Alternating rows without numbered class names */
+.adoption-tabs__table tbody tr:nth-child(even) {
+  background-color: var(--color-tint);
+}

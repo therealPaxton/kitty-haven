@@ -1,0 +1,40 @@
+.about-page__intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.about-page__story p {
+  max-width: 40rem;
+}
+
+.about-page__hours {
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.about-page__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.about-page__table th,
+.about-page__table td {
+  padding: 0.4rem 0.75rem;
+  text-align: left;
+}
+
+/* Alternating rows without numbered class names */
+.about-page__table tr:nth-child(odd) {
+  background-color: var(--color-tint);
+}
+
+@media (min-width: 52rem) {
+  .about-page__intro {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}

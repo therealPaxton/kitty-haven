@@ -1,0 +1,46 @@
+.submitted-applications {
+  padding: 1.5rem;
+  background-color: var(--color-tint);
+  border-radius: 0.75rem;
+}
+
+.submitted-applications__empty {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.submitted-applications__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.submitted-applications__item {
+  padding: 1rem;
+  background-color: var(--color-surface);
+  border-radius: 0.5rem;
+}
+
+.submitted-applications__item p {
+  margin: 0;
+}
+
+.submitted-applications__cat {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.submitted-applications__detail {
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+}
+
+.submitted-applications__status {
+  margin-top: 0.25rem;
+  color: var(--color-success);
+  font-weight: 700;
+}
