@@ -4,7 +4,7 @@ Whisker Haven is a React single page application (built with Vite) for a **ficti
 volunteer-run cat rescue. Visitors can browse adoptable cats, learn how adoption works,
 send an adoption application and read answers to common questions.
 
-**Live site:** _(GitHub Pages link goes here)_
+**Live site:** https://therealpaxton.github.io/kitty-haven/
 
 ## Pages (hash-based deep links)
 
